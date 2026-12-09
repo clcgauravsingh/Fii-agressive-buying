@@ -8,8 +8,8 @@ import pandas as pd
 
 URLS = {"BULK": "https://nsearchives.nseindia.com/content/equities/bulk.csv",
         "BLOCK": "https://nsearchives.nseindia.com/content/equities/block.csv"}
-MIN_CR = 100.0      # alert if FII NET buy in a stock >= Rs 100 cr that day
-STRONG_CR = 250.0   # tag STRONG at >= Rs 250 cr, or 2+ FII buyers, or 2+ day streak
+MIN_CR =  25.0     # alert if FII NET buy in a stock >= Rs 25 cr that day
+STRONG_CR = 100.0   # tag STRONG at >= Rs 100 cr, or 2+ FII buyers, or 2+ day streak
 STATE = "fii_state.json"
 HDR = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)", "Accept": "*/*",
        "Referer": "https://www.nseindia.com/"}
